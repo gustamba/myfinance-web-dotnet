@@ -7,4 +7,5 @@ public class Transacao
     public DateTime Data { get; set; }
     public Decimal Valor { get; set; }
     public int PlanoContaId { get; set; }
+    public PlanoConta? PlanoConta { get; set; }
 }
